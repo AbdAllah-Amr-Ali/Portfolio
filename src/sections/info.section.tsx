@@ -8,13 +8,6 @@ import { TextHover } from '../components/text-hover.component';
 export const InfoSection = () => {
 	return (
 		<div className='hero-section'>
-			<a
-				href='#about-me'
-				className='github-ribbon'
-			>
-				<div>About</div>
-				<span></span>
-			</a>
 			<FloatingButton
 				label='About Me'
 				className='first'
