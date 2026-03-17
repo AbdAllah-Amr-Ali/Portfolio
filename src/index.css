@@ -5,6 +5,14 @@
 	--textDim: hsl(0, 0%, 60%);
 	--background: hsl(0, 0%, 0%);
 	--background-reverse: hsl(0, 0%, 100%);
+
+	/* Project Cards / Backgrounds */
+	--project-card-bg: rgba(255, 255, 255, 0.03);
+	--project-card-border: rgba(255, 255, 255, 0.1);
+	--project-card-border-hover: rgba(255, 255, 255, 0.2);
+	--project-type-text: #aaa;
+	--project-desc-text: #ddd;
+	--tech-badge-bg: rgba(255, 255, 255, 0.1);
 	--scroll-bar: 31, 195, 255;
 	--primary: 31, 195, 255;
 	--primaryBg: hsla(155, 100%, 65%, 1%);
@@ -17,6 +25,22 @@
 	--accent: hsl(155, 100%, 94%);
 	--accentBg: hsla(155, 100%, 94%, 1%);
 	--accentHi: hsla(155, 100%, 100%, 25%);
+}
+
+[data-theme='light'] {
+	--text: hsl(0, 0%, 0%);
+	--text-reverse: hsl(0, 0%, 100%);
+	--textDim: hsl(0, 0%, 40%);
+	--background: hsl(0, 0%, 98%);
+	--background-reverse: hsl(0, 0%, 0%);
+
+	/* Project Cards / Backgrounds Light */
+	--project-card-bg: rgba(0, 0, 0, 0.03);
+	--project-card-border: rgba(0, 0, 0, 0.1);
+	--project-card-border-hover: rgba(0, 0, 0, 0.2);
+	--project-type-text: #555;
+	--project-desc-text: #333;
+	--tech-badge-bg: rgba(0, 0, 0, 0.1);
 }
 
 html {

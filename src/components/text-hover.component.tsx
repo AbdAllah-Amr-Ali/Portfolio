@@ -14,7 +14,7 @@ export const TextHover = ({ text, className }: TTextHoverProps) => {
 						'--delay': `${0.1 * index}s`,
 					}}
 				>
-					{char}
+					{char === ' ' ? '\u00A0' : char}
 				</span>
 			))}
 		</p>

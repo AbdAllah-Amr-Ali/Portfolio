@@ -1,98 +1,157 @@
-import { BiLogoTypescript } from 'react-icons/bi';
-import { DiMongodb, DiMsqlServer } from 'react-icons/di';
-import { FaBootstrap, FaNodeJs, FaReact } from 'react-icons/fa';
+import { BsCpu, BsTools } from 'react-icons/bs';
 import {
-	SiExpress,
-	SiFastify,
-	SiMui,
-	SiMysql,
-	SiShadcnui,
-	SiTailwindcss,
+	FaDocker,
+	FaGitAlt,
+	FaGithub,
+	FaHtml5,
+	FaLinux,
+	FaMicrochip,
+	FaPython,
+	FaVideo,
+} from 'react-icons/fa';
+import {
+	SiAdobeillustrator,
+	SiAdobephotoshop,
+	SiC,
+	SiCplusplus,
+	SiFirebase,
+	SiGnubash,
+	SiKubernetes,
+	SiMqtt,
+	SiRaspberrypi,
 } from 'react-icons/si';
-import { TbBrandNextjs } from 'react-icons/tb';
 
 import { GlowBox } from '../components/glow-box';
 import { SectionTitle } from '../components/section-title.component';
 
 const techs = [
 	{
-		heading: 'Core Stack I Work With',
+		heading: 'Programming',
 		items: [
 			{
-				title: 'Next JS',
-				icon: <TbBrandNextjs color='rgb(255, 255, 255)' />,
-				color: 'rgba(255, 255, 255, 0.4)',
+				title: 'C',
+				icon: <SiC color='rgb(168, 185, 204)' />,
+				color: 'rgba(168, 185, 204, 0.4)',
 			},
 			{
-				title: 'React JS',
-				icon: <FaReact color='rgb(97, 219, 251)' />,
-				color: 'rgb(97, 219, 251, 0.6)',
+				title: 'C++',
+				icon: <SiCplusplus color='rgb(0, 89, 156)' />,
+				color: 'rgba(0, 89, 156, 0.4)',
 			},
 			{
-				title: 'Node JS',
-				icon: <FaNodeJs color='rgb(104, 160, 99)' />,
-				color: 'rgb(104, 160, 99)',
+				title: 'Python',
+				icon: <FaPython color='rgb(55, 118, 171)' />,
+				color: 'rgba(55, 118, 171, 0.4)',
 			},
 			{
-				title: 'TypeScript',
-				icon: <BiLogoTypescript color='rgb(0, 122, 204)' />,
-				color: 'rgba(0, 122, 204, 0.6)',
+				title: 'Bash Scripting',
+				icon: <SiGnubash color='rgb(78, 170, 37)' />,
+				color: 'rgba(78, 170, 37, 0.4)',
 			},
 			{
-				title: 'Fastify',
-				icon: <SiFastify color='rgba(255, 255, 255)' />,
-				color: 'rgba(255, 255, 255, 0.4)',
-			},
-			{
-				title: 'Express JS',
-				icon: <SiExpress color='rgba(255, 255, 255)' />,
-				color: 'rgba(255, 255, 255, 0.4)',
+				title: 'HTML',
+				icon: <FaHtml5 color='rgb(227, 79, 38)' />,
+				color: 'rgba(227, 79, 38, 0.4)',
 			},
 		],
 	},
 	{
-		heading: 'UI & Styling',
+		heading: 'Embedded & IoT',
 		items: [
 			{
-				title: 'Material UI',
-				icon: <SiMui color='rgb(0, 127, 255)' />,
-				color: 'rgb(0, 127, 255, 0.6)',
+				title: 'Embedded Linux',
+				icon: <FaLinux color='rgb(252, 204, 34)' />,
+				color: 'rgba(252, 204, 34, 0.4)',
 			},
 			{
-				title: 'ShadCn UI',
-				icon: <SiShadcnui color='rgb(255, 255, 255)' />,
+				title: 'ESP8266',
+				icon: <BsCpu color='rgb(255, 255, 255)' />,
 				color: 'rgba(255, 255, 255, 0.4)',
 			},
 			{
-				title: 'Tailwind CSS',
-				icon: <SiTailwindcss color='rgb(6, 182, 212)' />,
-				color: 'rgb(6, 182, 212, 0.7)',
+				title: 'Raspberry Pi',
+				icon: <SiRaspberrypi color='rgb(197, 26, 74)' />,
+				color: 'rgba(197, 26, 74, 0.4)',
 			},
 			{
-				title: 'Bootstrap',
-				icon: <FaBootstrap color='rgb(125, 17, 248)' />,
-				color: 'rgb(125, 17, 248, 0.75)',
+				title: 'MQTT',
+				icon: <SiMqtt color='rgb(102, 0, 102)' />,
+				color: 'rgba(102, 0, 102, 0.4)',
 			},
-			// Optionally add ShadCn here
 		],
 	},
 	{
-		heading: 'Databases I Use',
+		heading: 'DevOps & Cloud',
 		items: [
 			{
-				title: 'MsSQL',
-				icon: <DiMsqlServer color='rgb(230, 50, 42)' />,
-				color: 'rgb(241, 83, 75, 0.5)',
+				title: 'Linux',
+				icon: <FaLinux color='rgb(252, 204, 34)' />,
+				color: 'rgba(252, 204, 34, 0.4)',
 			},
 			{
-				title: 'MongoDB',
-				icon: <DiMongodb color='rgb(0, 237, 100)' />,
-				color: 'rgb(0, 237, 100, 0.7)',
+				title: 'Git',
+				icon: <FaGitAlt color='rgb(240, 80, 50)' />,
+				color: 'rgba(240, 80, 50, 0.4)',
 			},
 			{
-				title: 'MySQL',
-				icon: <SiMysql color='rgb(0, 122, 158)' />,
-				color: 'rgb(0, 122, 158, 0.75)',
+				title: 'GitHub',
+				icon: <FaGithub color='rgb(255, 255, 255)' />,
+				color: 'rgba(255, 255, 255, 0.4)',
+			},
+			{
+				title: 'Docker',
+				icon: <FaDocker color='rgb(36, 150, 237)' />,
+				color: 'rgba(36, 150, 237, 0.4)',
+			},
+			{
+				title: 'Kubernetes',
+				icon: <SiKubernetes color='rgb(50, 108, 229)' />,
+				color: 'rgba(50, 108, 229, 0.4)',
+			},
+			{
+				title: 'Firebase',
+				icon: <SiFirebase color='rgb(255, 202, 40)' />,
+				color: 'rgba(255, 202, 40, 0.4)',
+			},
+		],
+	},
+	{
+		heading: 'Engineering Tools',
+		items: [
+			{
+				title: 'AutoCAD',
+				icon: <BsTools color='rgb(6, 150, 215)' />,
+				color: 'rgba(6, 150, 215, 0.4)',
+			},
+			{
+				title: 'SolidWorks',
+				icon: <BsTools color='rgb(221, 56, 56)' />,
+				color: 'rgba(221, 56, 56, 0.4)',
+			},
+			{
+				title: 'Proteus',
+				icon: <FaMicrochip color='rgb(0, 153, 0)' />,
+				color: 'rgba(0, 153, 0, 0.4)',
+			},
+		],
+	},
+	{
+		heading: 'Creative & Misc',
+		items: [
+			{
+				title: 'Photoshop',
+				icon: <SiAdobephotoshop color='rgb(49, 168, 255)' />,
+				color: 'rgba(49, 168, 255, 0.4)',
+			},
+			{
+				title: 'Illustrator',
+				icon: <SiAdobeillustrator color='rgb(255, 154, 0)' />,
+				color: 'rgba(255, 154, 0, 0.4)',
+			},
+			{
+				title: 'Video Editing',
+				icon: <FaVideo color='rgb(255, 255, 255)' />,
+				color: 'rgba(255, 255, 255, 0.4)',
 			},
 		],
 	},

@@ -1,0 +1,36 @@
+.theme-toggle-btn {
+	position: fixed;
+	top: 20px;
+	left: 40px;
+	z-index: 1000;
+	background: var(--background);
+	border: 1px solid var(--project-card-border);
+	padding: 10px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer !important;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	transition:
+		background-color 0.3s,
+		transform 0.3s,
+		border-color 0.3s;
+}
+
+.theme-toggle-btn * {
+	cursor: pointer !important;
+}
+
+.theme-toggle-btn:hover {
+	transform: scale(1.1);
+	border-color: var(--project-card-border-hover);
+}
+
+@media screen and (max-width: 700px) {
+	.theme-toggle-btn {
+		top: 15px;
+		left: 15px;
+		padding: 8px;
+	}
+}

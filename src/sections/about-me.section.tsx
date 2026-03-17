@@ -2,58 +2,76 @@ import { SectionTitle } from '../components/section-title.component';
 
 const timeline = [
 	{
-		title: 'Experience',
-		items: [
-			{
-				title: 'Full Stack Developer',
-				place: '@Wimetrix',
-				timePeriod: '2022 - Present',
-				description: (
-					<ul>
-						<li>
-							Contributed significantly to the development of main project{' '}
-							<strong>Sooperwizer</strong>, a pivotal project for automating and
-							optimizing textile processes.
-						</li>
-						<li>
-							Designed and developed multiple interactive data visualization
-							dashboards.
-						</li>
-						<li>Built several Android applications using React Native.</li>
-					</ul>
-				),
-			},
-		],
-	},
-	{
-		title: 'Certification',
-		items: [
-			{
-				title: 'Full Stack Developer',
-				place: 'House of Professionals (HOP)',
-				timePeriod: '2021 - 2022',
-				description: (
-					<ul>
-						<li>
-							Earned a Full Stack Development certification from the House of
-							Professional Developers.
-						</li>
-						<li>
-							Awarded for securing the top position in class, demonstrating
-							strong skills and commitment.
-						</li>
-					</ul>
-				),
-			},
-		],
-	},
-	{
 		title: 'Education',
 		items: [
 			{
-				title: 'Bachelor of Science in Computer Science (BSCS)',
-				place: 'Virtual University of Pakistan',
-				timePeriod: '2022 - Present',
+				title: 'Bachelor of Communication and Computer Engineering',
+				place: 'El Shorouk Academy, Cairo, Egypt',
+				timePeriod: 'Expected July 2028',
+				description: '',
+			},
+		],
+	},
+	{
+		title: 'Certifications & Workshops',
+		items: [
+			{
+				title: 'Embedded Linux Course (96 Hours)',
+				place: 'Orange Digital Center',
+				timePeriod: 'Dec 2024',
+				description: '',
+			},
+			{
+				title: 'Python Workshop',
+				place: 'EME | Sector B5',
+				timePeriod: 'Aug 2024',
+				description: '',
+			},
+			{
+				title: 'Raspberry Pi Workshop',
+				place: 'EME | Sector B5',
+				timePeriod: 'Jul 2024',
+				description: '',
+			},
+			{
+				title: 'C++ Programming Workshop',
+				place: 'Creativa Innovation Hub',
+				timePeriod: 'Sep 2023',
+				description: '',
+			},
+			{
+				title: 'Solidworks',
+				place: 'EME | Sector B5',
+				timePeriod: 'Expected Jun 2025',
+				description: '',
+			},
+		],
+	},
+	{
+		title: 'Languages',
+		items: [
+			{
+				title: 'Arabic',
+				place: 'Native',
+				timePeriod: '',
+				description: '',
+			},
+			{
+				title: 'English',
+				place: 'Upper Intermediate (B2)',
+				timePeriod: '',
+				description: '',
+			},
+			{
+				title: 'German',
+				place: 'Intermediate (B1)',
+				timePeriod: '',
+				description: '',
+			},
+			{
+				title: 'Japanese',
+				place: 'Beginner (N5)',
+				timePeriod: '',
 				description: '',
 			},
 		],
@@ -75,17 +93,19 @@ export const AboutMe = () => {
 			<div>
 				<div className='intro'>
 					<p style={{ marginTop: '20px' }}>
-						👋 Hey, I'm Abdullah Iqbal, a Full Stack Developer.
+						👋 Hey, I'm AbdAllah Amr Ali Hussein.
 					</p>
 					<p>
-						I've been working with <strong>React</strong> and{' '}
-						<strong>Node</strong> for the past <strong>three years</strong>,
-						building web applications that are fast, scalable and user-friendly.
+						Highly motivated Communication and Computer Engineering student with
+						a strong foundation in <strong>C/C++</strong>,{' '}
+						<strong>Python</strong>, and <strong>Embedded Linux</strong>.
+						Seeking an internship (Embedded Systems / AI tracks) to apply my
+						hands-on technical skills in microcontrollers, communication
+						protocols, and software development.
 					</p>
 					<p>
-						I like solving problems, learning new things, and experimenting with
-						different technologies. When I'm not coding, I'm probably working on
-						a side project or exploring something new.
+						Fully committed to professional discipline, long-term technical
+						growth, and eager to contribute to an innovative team environment.
 					</p>
 				</div>
 				<div>
@@ -102,10 +122,14 @@ export const AboutMe = () => {
 								>
 									<div className='timeline-item'>
 										<p className='designation'>{title}</p>
-										<p className='place'>
-											{place} | {timePeriod}
-										</p>
-										<div className='timeline-description'>{description}</div>
+										{(place || timePeriod) && (
+											<p className='place'>
+												{place} {place && timePeriod ? '|' : ''} {timePeriod}
+											</p>
+										)}
+										{description && (
+											<div className='timeline-description'>{description}</div>
+										)}
 									</div>
 								</div>
 							))}

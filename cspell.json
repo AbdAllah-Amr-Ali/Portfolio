@@ -1,12 +1,26 @@
 {
 	"words": [
+		"ABDALLAH",
+		"Adobeillustrator",
+		"Adobephotoshop",
 		"Avenir",
 		"BSCS",
+		"Cplusplus",
+		"Creativa",
+		"EMQX",
+		"Gnubash",
 		"Msql",
+		"Photoshop",
+		"Raspberrypi",
 		"Shadcnui",
+		"Shorouk",
+		"Solidworks",
 		"Sooperwizer",
-		"vite",
-		"Wimetrix"
+		"Supabase",
+		"Tkinter",
+		"Wimetrix",
+		"microcontrollers",
+		"vite"
 	],
 	"ignorePaths": [
 		"package-lock.json",
